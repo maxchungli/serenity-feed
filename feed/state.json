@@ -1,7 +1,6 @@
 {
-  "prices_at": "2026-12-03T18:07:23.314775+00:00",
+  "prices_at": "2026-12-05T01:45:11.121405+00:00",
   "missing": [
-    "AMAT",
     "AMSL",
     "ASHM",
     "BITF",
@@ -11,15 +10,13 @@
     "GRZ",
     "HY9H",
     "KLA",
-    "LCRX",
-    "LYC",
     "P4O",
     "QLCM",
     "SOL",
     "SYSS",
     "WLAC"
   ],
-  "since_id": "2128842871990268186",
+  "since_id": "2129015394690351563",
   "archive_id": "2127542619102413010",
   "tag_pending": 0
 }
